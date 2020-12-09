@@ -1,1 +1,1 @@
-Welcome to the iker.io wiki!
+There's nothing here
